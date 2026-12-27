@@ -1,0 +1,104 @@
+{
+  "1": [
+    {
+      "delivered_orders": 316981
+    }
+  ],
+  "2": [
+    {
+      "city": "Bengaluru",
+      "net_gmv": 32123771.74,
+      "rank": 1
+    },
+    {
+      "city": "Mumbai",
+      "net_gmv": 29164027.49,
+      "rank": 2
+    },
+    {
+      "city": "Gurugram",
+      "net_gmv": 17017372.66,
+      "rank": 3
+    },
+    {
+      "city": "Hyderabad",
+      "net_gmv": 16815852.52,
+      "rank": 4
+    }
+  ],
+  "3": [
+    {
+      "night_share_pct": 16.8904
+    }
+  ],
+  "4": [
+    {
+      "hour_band": "Day",
+      "aov": 575.3
+    },
+    {
+      "hour_band": "Night",
+      "aov": 475.08
+    }
+  ],
+  "5": [
+    {
+      "hour_band": "Day",
+      "on_time_pct": 66.584
+    },
+    {
+      "hour_band": "Night",
+      "on_time_pct": 80.3122
+    }
+  ],
+  "6": [
+    {
+      "hour_band": "Day",
+      "contribution_margin_per_order": 97.1743
+    },
+    {
+      "hour_band": "Night",
+      "contribution_margin_per_order": -21.5218
+    }
+  ],
+  "7": [
+    {
+      "city": "Hyderabad",
+      "cm_per_order": -52.1431
+    }
+  ],
+  "8": [
+    {
+      "repeat_pct": 85.7159,
+      "night_customers": 8968,
+      "repeat_customers": 7687
+    }
+  ],
+  "9": [
+    {
+      "hour_band": "Day",
+      "refund_pct": 1.8104
+    },
+    {
+      "hour_band": "Night",
+      "refund_pct": 2.7188
+    }
+  ],
+  "10": [
+    {
+      "duplicates_removed": 3702
+    }
+  ],
+  "11": [
+    {
+      "raw_utc": 102224
+    }
+  ],
+  "12": [
+    {
+      "free_delivery": 0.746706,
+      "control": 0.650129,
+      "lift_pct": 14.855
+    }
+  ]
+}
